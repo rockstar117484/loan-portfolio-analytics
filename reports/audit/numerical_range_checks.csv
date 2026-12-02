@@ -1,0 +1,14 @@
+column_name,minimum,maximum,negative_count,iqr_outlier_count,iqr_outlier_percentage
+ID,24890.0,173559.0,0,0,0.0
+year,2019.0,2019.0,0,0,0.0
+loan_amount,16500.0,3576500.0,0,1895,1.27
+rate_of_interest,0.0,8.0,0,856,0.76
+Interest_rate_spread,-3.638,3.357,21883,445,0.4
+Upfront_charges,0.0,60000.0,0,2880,2.64
+term,96.0,360.0,0,26944,18.13
+property_value,8000.0,16508000.0,0,5266,3.94
+income,0.0,578580.0,0,6546,4.69
+Credit_Score,500.0,900.0,0,0,0.0
+LTV,0.967478198,7831.25,0,1882,1.41
+Status,0.0,1.0,0,36639,24.64
+dtir1,5.0,61.0,0,2013,1.62
